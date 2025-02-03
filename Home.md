@@ -1,4 +1,3 @@
-Welcome to the BAE305-SP25-Lab2 wiki!
 # Laboratory Report for Lab 2 of BAE305 Spring 2025
 # Lab 2 – For Good Measure: Basic Circuits
 * By: Leah Moylan and Makenna Hull 
