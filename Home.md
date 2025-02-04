@@ -8,10 +8,11 @@ Lab goal; summary of work performed; summary of outcome
 The goal of this lab is to learn ... and ... . We measured ..., ..., using ..., ..., and .... Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki.
 
 # Materials
-List materials used in the lab (not the testing equipment, but that used to build the lab project)
-Solder protoboard
-Resistors
-Small piece of solder
+
+*Solder protoboard
+*Resistors
+*Small piece of solder
+*Prototyping breadboard
 
 # Assembly Procedures
 Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
@@ -64,7 +65,7 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 |1|1.05|Yes|
 |0.0002|0.032|No|
 
-3. The code we wrote had several bugs but with some help we made it work. The values displayed for the sensor measurement were XX.XX for a physical distance of XX.XX
+
 
 # Discussion
 Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
