@@ -1,7 +1,7 @@
 # Laboratory Report for Lab 2 of BAE305 Spring 2025
 # Lab 2 – For Good Measure: Basic Circuits
 * By: Leah Moylan and Makenna Hull 
-* Date Submitted: February __, 2025
+* Date Submitted: February 10, 2025
 
 # Summary
 Lab goal; summary of work performed; summary of outcome
@@ -15,7 +15,7 @@ The goal of this lab is to learn ... and ... . We measured ..., ..., using ..., 
 *Prototyping breadboard
 
 # Assembly Procedures
-Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
+Provide basic summary of steps performed in lab  The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
 
 1. What *YOU* did. How *YOU* did it.
@@ -52,19 +52,31 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 **Resistor Values Table**
 |Current Label|Measured Value|
 |----------|----------|
-|I1|99.89K|
-|I2/3|45|
-|I4||
-|Is/IL||
-   
-2. The results obtained for step 1.2 of this lab are shown in the table below.
+|I<sub>1<sub>|99.89K|
+|I<sub>2/3<sub>|45|
+|I<sub>4<sub>||
+|I<sub>5</sub>/I<sub>L</sub>|   
 
-**Capacitor Values Table**
-|Expected Value (&mu;F)|Measured Value (&mu;F)|Within Tolerance|
-|----------|----------|----------|
-|1|1.05|Yes|
-|0.0002|0.032|No|
+2. The results obtained for step FILL IN of this lab are shown in the table below.
 
+**Calculated and Measured Voltages**
+|Voltage|Measured Voltage (V)|Calculated Voltage(V)|
+|-----------|----------|----------|
+|V<sub>1</sub>|||
+|V<sub>2</sub>|||
+|V<sub>3</sub>|||
+|V<sub>4</sub>|||
+
+3. The results obtained for step FILL IN of this lab are shown in the table below. 
+
+**Power**
+|Circuit Element|Calculated Power(mW)|
+|----------|----------|
+|Source||
+|R<sub>1</sub>||
+|R<sub>2/3</sub>||
+|R<sub>4</sub>||
+|R<sub>5</sub>||
 
 
 # Discussion
