@@ -5,14 +5,15 @@
 
 # Summary
 Lab goal; summary of work performed; summary of outcome
-The goal of this lab is to learn ... and ... . We measured ..., ..., using ..., ..., and .... Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki.
+
+The goal of this lab is to practice dealing with basic circuits. We utilized Ohm's Law, Kirchhoff's current law (KCL), and Kirchhoff's voltage law (KVL). THevenin's, Norton's, and superposition theorems were also used. In this lab, we soldered on a basic circuit, measured voltages and currents on a series circuit, and confirmed KVL, KCL, Thevenin, Norton, and superposition theorems using a parallel circuit.   
 
 # Materials
 
-*Solder protoboard
-*Resistors
-*Small piece of solder
-*Prototyping breadboard
+-Solder protoboard
+-Resistors
+-Small piece of solder
+-Prototyping breadboard
 
 # Assembly Procedures
 Provide basic summary of steps performed in lab  The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
@@ -47,37 +48,34 @@ This section deals with the method for obtaining your results. Make sure to be c
 
  
 # Test Results
-The results obtained for step 1.1 of this lab are shown in the table below.
+The results obtained for step 2.1.5 of this lab are shown in the table below.
 
-**Resistor Values Table**
-|Current Label|Measured Value|
+**Table 1: Measured Currents**
+|Current Label|Measured Value (mA)|
 |----------|----------|
-|I<sub>1<sub>|99.89K|
-|I<sub>2/3<sub>|45|
-|I<sub>4<sub>||
-|I<sub>5</sub>/I<sub>L</sub>|   
+|I<sub>1<sub>|1.82|
+|I<sub>2/3<sub>|0.17|
+|I<sub>4<sub>|0.02|
+|I<sub>5</sub>/I<sub>L</sub>|1.62|   
 
-2. The results obtained for step FILL IN of this lab are shown in the table below.
+2. The results obtained for step 2.2.3 of this lab are shown in the table below.
 
-**Calculated and Measured Voltages**
+**Table 2: Voltage Comparisons**
 |Voltage|Measured Voltage (V)|Calculated Voltage(V)|
 |-----------|----------|----------|
-|V<sub>1</sub>|||
-|V<sub>2</sub>|||
-|V<sub>3</sub>|||
-|V<sub>4</sub>|||
+|V<sub>1</sub>|8.45||
+|V<sub>2</sub>|3.555||
+|V<sub>3</sub>|3.555||
+|V<sub>4</sub>|3.555||
 
-3. The results obtained for step FILL IN of this lab are shown in the table below. 
+3. The results obtained for step 2.3 of this lab are shown in the table below. 
 
-**Power**
-|Circuit Element|Calculated Power(mW)|
-|----------|----------|
-|Source||
-|R<sub>1</sub>||
-|R<sub>2/3</sub>||
-|R<sub>4</sub>||
-|R<sub>5</sub>||
-
+**Table 3: Thevenin-Norton Equivalents**
+|Circuit Element|Measured|Calculated|
+|----------|----------|----------|
+|V<sub>TH</sub>|9.69 V||
+|I<sub>N</sub>|2.59 mA||
+R<sub>TH</sub>/R<sub>N</sub>|3.76 kohms||
 
 # Discussion
 Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
@@ -91,5 +89,4 @@ Think about the lab exercises and make any interesting observation or analysis i
 # Conclusion
 Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
 
-In summary, we measured the resistance using the DMM we found out that most of the resistors fell within the tolerance.
-We also used a sensor and an Arduino controller to read a physical value. The error was acceptable/ too large. I think the resistance and capacitance measurements were long and repetitive, a better use of this time would have been to use the mathematical options of the oscilloscope.
+To summarize, our goal was to confirm Kirchoff's Voltage Law, Kirchhoff's Current Law, and Thevenin, Norton, and superposition theorems by comparing our measured values with our calculated values. The calculated values were found using the laws and theorems mentioned above.  
