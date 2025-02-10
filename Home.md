@@ -20,6 +20,29 @@ The goal of this lab is to practice dealing with basic circuits. We utilized Ohm
 Provide basic summary of steps performed in lab  The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
 
+1. We used the DMM to measure resistance of the four provided resistors.
+* We set the DMM to resistance.
+* We placed one lead on each side of the resistor.
+* We recorded the measured resistance.
+
+2. We built the below circuit on the solder protoboard.
+INSERT CIRCUIT DIAGRAM
+
+3. We soldered the circuit.
+* We set the temperature of the soldering iron to 500 &deg;C.
+* We wiped the end of the soldering iron on a damp sponge. 
+* We placed the tip of the piece of solder in contact with the resistor and held the soldering iron to it.
+* When a small bead of solder had formed around the resistor, we placed the soldering iron back in the stand.
+* We repeated these steps for each connection on the protoboard.
+
+3. We added two wires to the solder protoboard to connect to the power supply.
+* We placed the end of one wire in the terminal of R1 and the end of another wire in the terminal of R3.
+* We soldered the wires to the protoboard using the method above in step 2.
+* We connected 
+
+
+
+
 1. What *YOU* did. How *YOU* did it.
 2. We solder the resistors to a solder bread board.
 - We set the temperature of the soldering iron to 700 &deg;C.
