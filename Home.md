@@ -20,8 +20,7 @@ The goal of this lab is to practice dealing with basic circuits. We utilized Ohm
 Provide basic summary of steps performed in lab  The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
 
-Part 1 - Series Circuit
-
+**Part 1 - Series Circuit**
 1. We used the DMM to measure resistance of the seven provided resistors.
 * We set the DMM to resistance.
 * We placed one lead on each side of the resistor.
@@ -56,21 +55,30 @@ INSERT CIRCUIT DIAGRAM
 * We set the DMM to current, and plugged the lead on the DMM into the current spot.
 * We connected the DMM in series to R1 and recorded the current.
 
-Part 2 - Parallel Circuit
-
-2.1 - KCL
+**Part 2 - Parallel Circuit**
+_2.1 - KCL_
 1. We built the circuit shown below on the prototyping breadboard.
 INSERT CIRCUIT DIAGRAM
 
+2. We verified the DCPS is within 0.1V of 12V.
+* We set the DMM to Voltage and plugged the lead into the voltage spot.
+* We connected the leads of the DMM to the leads of the DCPS and measured the voltage.
+
+3. We measured the current through all of the resistors in the circuit.
+* We set the DMM to current, and plugged the lead on the DMM into the current spot.
+* We connected the DMM in series to one resistor at a time and recorded the current.
+
+_2.2 - KVL_
+1. We measured the voltage across all of the resistors in the circuit.
+* We set the DMM to voltage, and plugged the lead on the DMM into the voltage spot.
+* We connected the DMM in parallel to one resistor at a time and recorded the voltage.
+
+2. We calculated the voltage drop for each resistor.
+* We used Ohm's Law (V=IR), the currents recorded in Table 1?????, and the resistances recorded in .......... to calculate the voltages.
+
+3. We 
 
 
-
-
-1. What *YOU* did. How *YOU* did it.
-2. We solder the resistors to a solder bread board.
-- We set the temperature of the soldering iron to 700 &deg;C.
-- We tinned the soldering iron.
-- We made contact of the soldering iron, the component to be soldered, and some solder. Below is a picture.
 
 ![A test image](https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/Cable.jpg)
 *Caption goes here*
@@ -96,6 +104,7 @@ This section deals with the method for obtaining your results. Make sure to be c
 6. 
 * We disconnected the side of R1 next to R2.
 * We held one lead to the disconnected side of R1 and one lead to R2 on the side of R1 and recorded the current. 
+
 
  
 # Test Results
