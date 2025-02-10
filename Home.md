@@ -20,7 +20,9 @@ The goal of this lab is to practice dealing with basic circuits. We utilized Ohm
 Provide basic summary of steps performed in lab  The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
 
-1. We used the DMM to measure resistance of the four provided resistors.
+Part 1 - Series Circuit
+
+1. We used the DMM to measure resistance of the seven provided resistors.
 * We set the DMM to resistance.
 * We placed one lead on each side of the resistor.
 * We recorded the measured resistance.
@@ -38,7 +40,28 @@ INSERT CIRCUIT DIAGRAM
 3. We added two wires to the solder protoboard to connect to the power supply.
 * We placed the end of one wire in the terminal of R1 and the end of another wire in the terminal of R3.
 * We soldered the wires to the protoboard using the method above in step 2.
-* We connected 
+
+4. We connected the circuit to the DCPS.
+* We plugged the red lead into "Main Output" and the black lead into "1-36 VDC."
+* We connected the red lead to the wire connected to the terminal of R1.
+* We connected the black lead to the wire connected to the terminal of R3.
+* We set the DCPS to 10VDC.
+
+5. We measured the voltage drop across each resistor in the circuit.
+* We set the DMM to voltage, and plugged the lead on the DMM into the voltage spot.
+* We held one lead to each side of the resistor and recorded the displayed voltage.
+* We repeated this for all three resistors in the circuit.
+
+6. We measured the current in the circuits.
+* We set the DMM to current, and plugged the lead on the DMM into the current spot.
+* We connected the DMM in series to R1 and recorded the current.
+
+Part 2 - Parallel Circuit
+
+2.1 - KCL
+1. We built the circuit shown below on the prototyping breadboard.
+INSERT CIRCUIT DIAGRAM
+
 
 
 
@@ -69,6 +92,10 @@ Or perhaps a nicer smaller, centered image like this (using html):
 This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results.
 * To measure the equivalent resistance we placed the DMM in terminal X of R1 and terminal X on R3.
 * To measure the capacitance of the capacitor we used the DMM in mode X.
+
+6. 
+* We disconnected the side of R1 next to R2.
+* We held one lead to the disconnected side of R1 and one lead to R2 on the side of R1 and recorded the current. 
 
  
 # Test Results
