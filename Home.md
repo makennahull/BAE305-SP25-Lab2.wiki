@@ -11,7 +11,8 @@ The goal of this lab is to practice dealing with basic circuits. We utilized Ohm
 # Materials
 
 -Solder protoboard
--Resistors
+-Resistors (1kΩ, 2.2 kΩ, 2.2 kΩ, 5.1 kΩ, 4.7 kΩ, 6.8 kΩ, 15 kΩ, 220 kΩ)
+-Soldering station
 -Small piece of solder
 -Prototyping breadboard
 
@@ -39,7 +40,7 @@ Or perhaps a nicer smaller, centered image like this (using html):
 
 # Test Equipment
 1. Fluke 87 V DMM
-2. DC Power Supply
+2. DC Power Supply (DCPS)
 
 # Test Procedures
 This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results.
