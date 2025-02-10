@@ -10,11 +10,11 @@ The goal of this lab is to practice dealing with basic circuits. We utilized Ohm
 
 # Materials
 
--Solder protoboard
--Resistors (1kΩ, 2.2 kΩ, 2.2 kΩ, 5.1 kΩ, 4.7 kΩ, 6.8 kΩ, 15 kΩ, 220 kΩ)
--Soldering station
--Small piece of solder
--Prototyping breadboard
+* Solder protoboard
+* Resistors (1kΩ, 2.2 kΩ, 2.2 kΩ, 5.1 kΩ, 4.7 kΩ, 6.8 kΩ, 15 kΩ, 220 kΩ)
+* Soldering station
+* Small piece of solder
+* Prototyping breadboard
 
 # Assembly Procedures
 Provide basic summary of steps performed in lab  The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
