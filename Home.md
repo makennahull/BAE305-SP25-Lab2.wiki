@@ -140,9 +140,23 @@ Part 2 - Parallel Circuit
 
 
 # Test Results
+The results obtained for step 1.2 of this lab are shown in the table below. 
+**Table 1: Voltage Drop in Series Circuit**
+|Voltage Label|Voltage Drop (Volts)|
+|----------|----------|
+|V<sub>1<sub>|1.19|
+|V<sub>2<sub>|2.66|
+|V<sub>3<sub>|6.15|
+
+**Table 2: Current in Series Circuit**
+|Current Label|Current (mA)
+|----------|----------|
+|I<sub>1<sub>|1.21|
+|I<sub>2<sub>|1.21|
+|I<sub>3<sub>|1.21|
 The results obtained for step 2.1.5 of this lab are shown in the table below.
 
-**Table 1: Measured Currents**
+**Table 2: Measured Currents**
 |Current Label|Measured Value (mA)|
 |----------|----------|
 |I<sub>1<sub>|1.82|
@@ -156,9 +170,9 @@ The results obtained for step 2.2.3 of this lab are shown in the table below.
 |Voltage|Measured Voltage (V)|Calculated Voltage(V)|
 |-----------|----------|----------|
 |V<sub>1</sub>|8.45|8.47|
-|V<sub>2</sub>|3.555|1.13|
-|V<sub>3</sub>|3.555|2.53|
-|V<sub>4</sub>|3.555|4.36|
+|V<sub>2</sub>|1.11|1.13|
+|V<sub>3</sub>|2.55|2.53|
+|V<sub>4</sub>|4.32|4.36|
 
 The results obtained for step 2.3 of this lab are shown in the table below. 
 
