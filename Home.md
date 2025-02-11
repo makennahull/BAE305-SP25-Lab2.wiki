@@ -121,7 +121,7 @@ _2.2 - KVL_
 * We set the DMM to current.
 * We connected the DMM to the terminals of R4 and recorded the current.
 
-6. We measured the equivalent resistance of the whole passive circuit (R<sub>TH<sub>/R<sub>N<sub> ).
+6. We measured the equivalent resistance of the whole passive circuit (R<sub>TH<sub> /R<sub>N<sub> ).
 * We removed the DCPS from the circuit.
 * We used a wire to connect the disconnected ends of R1 and R3.
 * We set the DMM to resistance and measured the resistance across R1 and R3.
