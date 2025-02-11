@@ -150,17 +150,17 @@ The results obtained for step 2.1.5 of this lab are shown in the table below.
 |I<sub>4<sub>|0.02|
 |I<sub>5</sub>/I<sub>L</sub>|1.62|   
 
-2. The results obtained for step 2.2.3 of this lab are shown in the table below.
+The results obtained for step 2.2.3 of this lab are shown in the table below.
 
 **Table 2: Voltage Comparisons**
 |Voltage|Measured Voltage (V)|Calculated Voltage(V)|
 |-----------|----------|----------|
-|V<sub>1</sub>|8.45||
-|V<sub>2</sub>|3.555||
-|V<sub>3</sub>|3.555||
-|V<sub>4</sub>|3.555||
+|V<sub>1</sub>|8.45|8.47|
+|V<sub>2</sub>|3.555|1.13|
+|V<sub>3</sub>|3.555|2.53|
+|V<sub>4</sub>|3.555|4.36|
 
-3. The results obtained for step 2.3 of this lab are shown in the table below. 
+The results obtained for step 2.3 of this lab are shown in the table below. 
 
 **Table 3: Thevenin-Norton Equivalents**
 |Circuit Element|Measured|Calculated|
@@ -172,7 +172,9 @@ R<sub>TH</sub>/R<sub>N</sub>|3.76 kohms||
 # Discussion
 Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
 
-We were able to measure all the resistors and found out that only R5's value was not whithin the tolerance as shown in table X
+Kirchhoff's Law states that the sum of all currents flowing into a load equals the sum of currents flowing out of the load. When analyzing our circuit, you can use the node at the top of the circuit to look at the relationship between all of the currents. In doing so, you have 1.82 mA= (0.17+0.02+1.62)mA. This gives you 1.82 mA= 1.81 mA. This 0.1 mA difference is acceptable and is likely due to rounding differences. So, yes, the measured currents are in agreement with Kirchhoff's Current Law. 
+
+Kirchhoff's Voltage Law says that the sum of all voltages in a circuit are equal to zero when dealing with a closed loop series path. 
 
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
 
