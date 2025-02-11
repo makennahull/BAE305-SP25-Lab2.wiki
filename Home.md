@@ -102,7 +102,7 @@ _2.2 - KVL_
 * We connected the DMM in parallel to one resistor at a time and recorded the voltage.
 
 2. We calculated the voltage drop for each resistor.
-* We used Ohm's Law (V=IR), the currents recorded in Table 1?????, and the resistances recorded in .......... to calculate the voltages.
+* We used Ohm's Law (V=IR), the currents recorded in Table 2: Measured Currents, and the resistances recorded in Table 1: Resistance Values to calculate the voltages.
 
 3. We Removed R5 from the circuit.
 </p>
@@ -135,12 +135,15 @@ _2.2 - KVL_
 **Using the DMM**
 
 - As a Voltmeter
+
 We set the dial to Volts and plugged the red lead into the voltage spot. We placed the DMM in parallel with the element being measured. This was done by placing one DMM lead on either side of the element.
 
 - As a Ammeter
+
 We set the dial to Amperes and plugged the red lead into the current spot. We placed the DMM in series with the element being measured. This was done by disconnecting one end of the element and placing the DMM lead to it and connecting the other DMM lead to the adjacent element.
 
 - As an Ohm meter
+
 We set the dial to Ohms and plugged the red lead into the voltage spot. We measured resistance by placing the DMM leads on either side of the resistor.
 
 
@@ -224,7 +227,7 @@ Kirchhoff's Law states that the sum of all currents flowing into a load equals t
 
 Kirchhoff's Voltage Law says that the sum of all voltages in a circuit are equal to zero. Looking at the loops in the parallel circuit, you can add V<sub>1</sub>, V<sub>2/3</sub>, and V<sub>in</sub>, you get that 8.45+3.55-12=0. While your answer is off by 0.05, we can claim that is due to rounding differences. The other two loops in the circuit have the same answer. So, the measured voltages agree with Kirchoff's Voltage Law. When finding our calculated voltages, we used the resistance values we measured at the beginning of the lab, which can be found in Table 1. Looking at those same loops, but using the calculated voltages, you get the following equations: 8.47+3.66-12=0, 8.47+4.36-12=0, and 8.47+3.53-12=0. The differences in these are 0.13, 0.83, and 0, respectively. Since our value for V<sub>4</sub> was within tolerance, it is more likely that this larger difference is due to the value we measured for the I<sub>4</sub>. 
 
-To find the power delivered by the power supply and the power dissipated by each resistor, we used the following relationships: P=IV=V<sup>2</sup>/R=I<sup>2</sup>/R. We found the total power dissipated to be INSERT VALUE HERE, while the power delivered was found to be INSERT VALUE HERE.
+To find the power delivered by the power supply and the power dissipated by each resistor, we used the following relationships: P=IV=V<sup>2</sup>/R=I<sup>2</sup>/R. We found the total power dissipated to be 0.021 W, while the power delivered was found to be 0.0218 W.
 
 To calculate R<sub>TH</sub>, V<sub>TH</sub>, and I<sub>N</sub>, you have to use circuit analysis. To calculate V<sub>TH</sub>, you identify the terminals, remove the load, and can then find the open-circuit voltage, which we found to be 9.53 volts. This is in agreement with our measured value. To calculate I<sub>N</sub>,you identify the terminals, remove the load, and then short the terminals. You can then use Ohm's Law to calculate the current, which we found to be 2.52 mA. This also agrees with our measured value. To findR<sub>TH</sub>,you identify the terminals, remove the voltage source, and then calculate the equivalent resistance. We found this to be 3.79 kΩ, which agrees with our measured value. 
 
