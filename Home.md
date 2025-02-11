@@ -123,13 +123,17 @@ We set the dial to Ohms and plugged the red lead into the voltage spot. We measu
 
 
 **Step specifics (numbering corresponds to assembly procedures)**
+
 Part 1 - Series Circuit
+
 7. 
 * We disconnected the side of R1 next to R2.
 * We held one lead to the disconnected side of R1 and one lead to R2 on the side of R1 and recorded the current. 
 
 Part 2 - Parallel Circuit
+
 2.1 - KCL
+
 1. 
 * Resistors in series were placed with one end of each in the same row in adjacent columns.
 * Resistors in parallel were placed in adjacent columns with both ends in the same rows.
