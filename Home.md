@@ -133,13 +133,14 @@ _2.2 - KVL_
 # Test Procedures
 
 **Using the DMM**
-* As a Voltmeter
+
+- As a Voltmeter
 We set the dial to Volts and plugged the red lead into the voltage spot. We placed the DMM in parallel with the element being measured. This was done by placing one DMM lead on either side of the element.
 
-* As a Ammeter
+- As a Ammeter
 We set the dial to Amperes and plugged the red lead into the current spot. We placed the DMM in series with the element being measured. This was done by disconnecting one end of the element and placing the DMM lead to it and connecting the other DMM lead to the adjacent element.
 
-* As an Ohm meter
+- As an Ohm meter
 We set the dial to Ohms and plugged the red lead into the voltage spot. We measured resistance by placing the DMM leads on either side of the resistor.
 
 
