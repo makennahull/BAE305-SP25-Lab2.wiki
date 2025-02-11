@@ -36,26 +36,27 @@ INSERT CIRCUIT DIAGRAM
 * When a small bead of solder had formed around the resistor, we placed the soldering iron back in the stand.
 * We repeated these steps for each connection on the protoboard.
 
-3. We added two wires to the solder protoboard to connect to the power supply.
+4. We added two wires to the solder protoboard to connect to the power supply.
 * We placed the end of one wire in the terminal of R1 and the end of another wire in the terminal of R3.
 * We soldered the wires to the protoboard using the method above in step 2.
 
-4. We connected the circuit to the DCPS.
+5. We connected the circuit to the DCPS.
 * We plugged the red lead into "Main Output" and the black lead into "1-36 VDC."
 * We connected the red lead to the wire connected to the terminal of R1.
 * We connected the black lead to the wire connected to the terminal of R3.
 * We set the DCPS to 10VDC.
 
-5. We measured the voltage drop across each resistor in the circuit.
+6. We measured the voltage drop across each resistor in the circuit.
 * We set the DMM to voltage.
 * We held one lead to each side of the resistor and recorded the displayed voltage.
 * We repeated this for all three resistors in the circuit.
 
-6. We measured the current in the circuits.
+7. We measured the current in the circuits.
 * We set the DMM to current.
 * We connected the DMM in series to R1 and recorded the current.
 
 **Part 2 - Parallel Circuit**
+
 _2.1 - KCL_
 1. We built the circuit shown below on the prototyping breadboard.
 INSERT CIRCUIT DIAGRAM
