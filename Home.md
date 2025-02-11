@@ -198,7 +198,7 @@ R<sub>TH</sub>/R<sub>N</sub>|3.76 kΩ|3.79 kΩ|
 
 Kirchhoff's Law states that the sum of all currents flowing into a load equals the sum of currents flowing out of the load. When analyzing our circuit, you can use the node at the top of the circuit to look at the relationship between all of the currents. In doing so, you have 1.82 mA= (0.17+0.02+1.62)mA. This gives you 1.82 mA= 1.81 mA. This 0.1 mA difference is acceptable and is likely due to rounding differences. So, yes, the measured currents are in agreement with Kirchhoff's Current Law. 
 
-Kirchhoff's Voltage Law says that the sum of all voltages in a circuit are equal to zero. When finding our calculated voltages, we used the resistance values we measured at the beginning of the lab, which can be found in Table 1.  
+Kirchhoff's Voltage Law says that the sum of all voltages in a circuit are equal to zero. Looking at the loops in the parallel circuit, you can add V<sub>1</sub>, V<sub>2/3</sub>, and V<sub>in</sub>, you get that 8.45+3.55-12=0. While your answer is off by 0.05, we can claim that is due to rounding differences. The other two loops in the circuit have the same answer. So, the measured voltages agree with Kirchoff's Voltage Law. When finding our calculated voltages, we used the resistance values we measured at the beginning of the lab, which can be found in Table 1.  
 
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
 
