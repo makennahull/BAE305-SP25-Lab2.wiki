@@ -200,6 +200,8 @@ Kirchhoff's Law states that the sum of all currents flowing into a load equals t
 
 Kirchhoff's Voltage Law says that the sum of all voltages in a circuit are equal to zero. Looking at the loops in the parallel circuit, you can add V<sub>1</sub>, V<sub>2/3</sub>, and V<sub>in</sub>, you get that 8.45+3.55-12=0. While your answer is off by 0.05, we can claim that is due to rounding differences. The other two loops in the circuit have the same answer. So, the measured voltages agree with Kirchoff's Voltage Law. When finding our calculated voltages, we used the resistance values we measured at the beginning of the lab, which can be found in Table 1. Looking at those same loops, but using the calculated voltages, you get the following equations: 8.47+3.66-12=0, 8.47+4.36-12=0, and 8.47+3.53-12=0. The differences in these are 0.13, 0.83, and 0, respectively. Since our value for V,sub>4</sub> was within tolerance, it is more likely that this larger difference is due to the value we measured for the I<sub>4</sub>. 
 
+To find the power delivered by the power supply and the power dissipated by each resistor, we used the following relationships: P=IV=V<sup>2</sup>/R=i<sup>2</sup>/R. We found the total power dissipated to be INSERT VALUE HERE, while the power delivered was found to be INSERT VALUE HERE.
+
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
 
 Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab.
