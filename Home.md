@@ -5,7 +5,7 @@
 
 # Summary
 
-The goal of this lab is to practice dealing with basic circuits. We utilized Ohm's Law, Kirchhoff's current law (KCL), and Kirchhoff's voltage law (KVL). THevenin's, Norton's, and superposition theorems were also used. In this lab, we soldered on a basic circuit, measured voltages and currents on a series circuit, and confirmed KVL, KCL, Thevenin, Norton, and superposition theorems using a parallel circuit. Generally, our measured and calculated values agreed with each other.   
+The goal of this lab is to practice dealing with basic circuits. We utilized Ohm's Law, Kirchhoff's current law (KCL), and Kirchhoff's voltage law (KVL). Thevenin's, Norton's, and superposition theorems were also used. In this lab, we soldered on a basic circuit, measured voltages and currents on a series circuit, and confirmed KVL, KCL, Thevenin, Norton, and superposition theorems using a parallel circuit. Generally, our measured and calculated values agreed with each other.   
 
 # Materials
 
@@ -16,8 +16,6 @@ The goal of this lab is to practice dealing with basic circuits. We utilized Ohm
 * Prototyping breadboard
 
 # Assembly Procedures
-Provide basic summary of steps performed in lab  The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
-You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
 
 **Part 1 - Series Circuit**
 1. We used the DMM to measure resistance of the seven provided resistors.
@@ -140,6 +138,7 @@ Part 2 - Parallel Circuit
 
 # Test Results
 The results obtained for step 1.1 of this lab are shown in the table below. 
+
 **Table 1: Resistance Values**
 |Expected Resistance (Ω)| Actual Resistance (Ω)|
 |----------|----------|
@@ -150,6 +149,7 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 |15000|14880|
 
 The results obtained for step 1.2 of this lab are shown in the table below. 
+
 **Table 1: Voltage Drop in Series Circuit**
 |Voltage Label|Voltage Drop (Volts)|
 |----------|----------|
