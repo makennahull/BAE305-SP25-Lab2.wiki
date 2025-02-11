@@ -31,12 +31,25 @@ The goal of this lab is to practice dealing with basic circuits. We utilized Ohm
   <em>Figure 1. Series Circuit</em>
 </p>
 
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab2/blob/main/Solderpic.jpg.png">
+</p>
+<p align="center">
+  <em>Figure 2. Series Circuit on solder protoboard </em>
+</p>
+
 3. We soldered the circuit.
 * We set the temperature of the soldering iron to 500 &deg;C.
 * We wiped the end of the soldering iron on a damp sponge. 
 * We placed the tip of the piece of solder in contact with the resistor and held the soldering iron to it.
 * When a small bead of solder had formed around the resistor, we placed the soldering iron back in the stand.
 * We repeated these steps for each connection on the protoboard.
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab2/blob/main/Soldercircuit.jpg.">
+</p>
+<p align="center">
+  <em>Figure 3. Soldered circuit </em>
+</p>
 
 4. We added two wires to the solder protoboard to connect to the power supply.
 * We placed the end of one wire in the terminal of R1 and the end of another wire in the terminal of R3.
@@ -61,7 +74,19 @@ The goal of this lab is to practice dealing with basic circuits. We utilized Ohm
 
 _2.1 - KCL_
 1. We built the circuit shown below on the prototyping breadboard.
-INSERT CIRCUIT DIAGRAM
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab2/blob/main/Circuit Drawing 2.png">
+</p>
+<p align="center">
+  <em>Figure 4. Series-Parallel Circuit </em>
+
+</p>
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab2/blob/main/Parallel5resistor.jpg">
+</p>
+<p align="center">
+  <em>Figure 5. Series-Parallel circuit on breadboard </em>
+</p>
 
 2. We verified the DCPS is within 0.1V of 12V.
 * We set the DMM to Voltage.
@@ -80,6 +105,13 @@ _2.2 - KVL_
 * We used Ohm's Law (V=IR), the currents recorded in Table 1?????, and the resistances recorded in .......... to calculate the voltages.
 
 3. We Removed R5 from the circuit.
+</p>
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab2/blob/main/Parallel4resistor.jpg">
+</p>
+<p align="center">
+  <em>Figure 6. Series-Parallel circuit on breadboard with R5 removed </em>
+</p>
 
 4. We measured the voltage across R4 (V<sub>TH<sub>).
 * We set the DMM to voltage.
@@ -93,19 +125,6 @@ _2.2 - KVL_
 * We removed the DCPS from the circuit.
 * We used a wire to connect the disconnected ends of R1 and R3.
 * We set the DMM to resistance and measured the resistance across R1 and R3.
-
-
-![A test image](https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/Cable.jpg)
-*Caption goes here*
-
-Or perhaps a nicer smaller, centered image like this (using html):
-<p align="center">
-<img width=50% src="https://github.com/cjarro-uky/BAE305-Lab-Template/blob/main/LED.jpg">
-</p>
-<p align="center">
-  <em>Caption goes here too</em>
-</p>
-
 
 # Test Equipment
 1. Fluke 87 V DMM
