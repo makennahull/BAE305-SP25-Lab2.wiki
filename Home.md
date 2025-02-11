@@ -47,12 +47,12 @@ INSERT CIRCUIT DIAGRAM
 * We set the DCPS to 10VDC.
 
 5. We measured the voltage drop across each resistor in the circuit.
-* We set the DMM to voltage, and plugged the lead on the DMM into the voltage spot.
+* We set the DMM to voltage.
 * We held one lead to each side of the resistor and recorded the displayed voltage.
 * We repeated this for all three resistors in the circuit.
 
 6. We measured the current in the circuits.
-* We set the DMM to current, and plugged the lead on the DMM into the current spot.
+* We set the DMM to current.
 * We connected the DMM in series to R1 and recorded the current.
 
 **Part 2 - Parallel Circuit**
@@ -61,23 +61,35 @@ _2.1 - KCL_
 INSERT CIRCUIT DIAGRAM
 
 2. We verified the DCPS is within 0.1V of 12V.
-* We set the DMM to Voltage and plugged the lead into the voltage spot.
+* We set the DMM to Voltage.
 * We connected the leads of the DMM to the leads of the DCPS and measured the voltage.
 
 3. We measured the current through all of the resistors in the circuit.
-* We set the DMM to current, and plugged the lead on the DMM into the current spot.
+* We set the DMM to current.
 * We connected the DMM in series to one resistor at a time and recorded the current.
 
 _2.2 - KVL_
 1. We measured the voltage across all of the resistors in the circuit.
-* We set the DMM to voltage, and plugged the lead on the DMM into the voltage spot.
+* We set the DMM to voltage.
 * We connected the DMM in parallel to one resistor at a time and recorded the voltage.
 
 2. We calculated the voltage drop for each resistor.
 * We used Ohm's Law (V=IR), the currents recorded in Table 1?????, and the resistances recorded in .......... to calculate the voltages.
 
-3. We 
+3. We Removed R5 from the circuit.
 
+4. We measured the voltage across R4 (V<sub>TH<sub>).
+* We set the DMM to voltage.
+* We connected the DMM in parallel to R4 and recorded the voltage.
+
+5. We measured I<sub>N<sub>.
+* We set the DMM to current.
+* We connected the DMM to the terminals of R4 and recorded the current.
+
+6. We measured the equivalent resistance of the whole passive circuit (R<sub>TH<sub>/R<sub>N<sub>).
+* We removed the DCPS from the circuit.
+* We used a wire to connect the disconnected ends of R1 and R3.
+* We set the DMM to resistance and measured the resistance across R1 and R3.
 
 
 ![A test image](https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/Cable.jpg)
