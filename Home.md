@@ -170,25 +170,25 @@ The results obtained for step 2.2.3 of this lab are shown in the table below.
 |Voltage|Measured Voltage (V)|Calculated Voltage(V)|
 |-----------|----------|----------|
 |V<sub>1</sub>|8.45|8.47|
-|V<sub>2</sub>|1.11|1.13|
-|V<sub>3</sub>|2.55|2.53|
-|V<sub>4</sub>|4.32|4.36|
+|V<sub>2</sub>|3.55|1.13|
+|V<sub>3</sub>|3.55|2.53|
+|V<sub>4</sub>|3.55|4.36|
 
 The results obtained for step 2.3 of this lab are shown in the table below. 
 
 **Table 3: Thevenin-Norton Equivalents**
 |Circuit Element|Measured|Calculated|
 |----------|----------|----------|
-|V<sub>TH</sub>|9.69 V||
-|I<sub>N</sub>|2.59 mA||
-R<sub>TH</sub>/R<sub>N</sub>|3.76 kohms||
+|V<sub>TH</sub>|9.69 V|9.53 V|
+|I<sub>N</sub>|2.59 mA|2.52 mA|
+R<sub>TH</sub>/R<sub>N</sub>|3.76 kohms|3.79 kohms|
 
 # Discussion
 Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
 
 Kirchhoff's Law states that the sum of all currents flowing into a load equals the sum of currents flowing out of the load. When analyzing our circuit, you can use the node at the top of the circuit to look at the relationship between all of the currents. In doing so, you have 1.82 mA= (0.17+0.02+1.62)mA. This gives you 1.82 mA= 1.81 mA. This 0.1 mA difference is acceptable and is likely due to rounding differences. So, yes, the measured currents are in agreement with Kirchhoff's Current Law. 
 
-Kirchhoff's Voltage Law says that the sum of all voltages in a circuit are equal to zero when dealing with a closed loop series path. 
+Kirchhoff's Voltage Law says that the sum of all voltages in a circuit are equal to zero. 
 
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
 
