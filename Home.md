@@ -24,7 +24,14 @@ The goal of this lab is to practice dealing with basic circuits. We utilized Ohm
 * We recorded the measured resistance.
 
 2. We built the below circuit on the solder protoboard.
-INSERT CIRCUIT DIAGRAM
+https://github.com/makennahull/BAE305-SP25-Lab2/blob/main/Circuit Drawing 1.png
+
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab2/blob/main/Circuit Drawing 1.png">
+</p>
+<p align="center">
+  <em>Figure 1. Series Circuit</em>
+</p>
 
 3. We soldered the circuit.
 * We set the temperature of the soldering iron to 500 &deg;C.
