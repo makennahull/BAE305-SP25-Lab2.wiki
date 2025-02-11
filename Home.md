@@ -32,7 +32,7 @@ The goal of this lab is to practice dealing with basic circuits. We utilized Ohm
 </p>
 
 <p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab2/blob/main/Solderpic.jpg.png">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab2/blob/main/Solderpic.jpg">
 </p>
 <p align="center">
   <em>Figure 2. Series Circuit on solder protoboard </em>
@@ -45,7 +45,7 @@ The goal of this lab is to practice dealing with basic circuits. We utilized Ohm
 * When a small bead of solder had formed around the resistor, we placed the soldering iron back in the stand.
 * We repeated these steps for each connection on the protoboard.
 <p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab2/blob/main/Soldercircuit.jpg.">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab2/blob/main/Soldercircuit.jpg">
 </p>
 <p align="center">
   <em>Figure 3. Soldered circuit </em>
@@ -121,7 +121,7 @@ _2.2 - KVL_
 * We set the DMM to current.
 * We connected the DMM to the terminals of R4 and recorded the current.
 
-6. We measured the equivalent resistance of the whole passive circuit (R<sub>TH<sub>/R<sub>N<sub>).
+6. We measured the equivalent resistance of the whole passive circuit (R<sub>TH<sub>/R<sub>N<sub> ).
 * We removed the DCPS from the circuit.
 * We used a wire to connect the disconnected ends of R1 and R3.
 * We set the DMM to resistance and measured the resistance across R1 and R3.
