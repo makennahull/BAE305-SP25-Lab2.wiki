@@ -202,11 +202,9 @@ Kirchhoff's Voltage Law says that the sum of all voltages in a circuit are equal
 
 To find the power delivered by the power supply and the power dissipated by each resistor, we used the following relationships: P=IV=V<sup>2</sup>/R=i<sup>2</sup>/R. We found the total power dissipated to be INSERT VALUE HERE, while the power delivered was found to be INSERT VALUE HERE.
 
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
+To calculate R<sub>TH</sub>, V<sub>TH</sub>, and I<sub>N</sub>, you have to use circuit analysis. To calculate V<sub>TH</sub>, you identify the terminals, remove the load, and can then find the open-circuit voltage, which we found to be 9.53 volts. This is in agreement with our measured value. To calculate I<sub>N</sub>,you identify the terminals, remove the load, and then short the terminals. You can then use Ohm's Law to calculate the current, which we found to be 2.52 mA. This also agrees with our measured value. To findR<sub>TH</sub>,you identify the terminals, remove the voltage source, and then calculate the equivalent resistance. We found this to be 3.79 kΩ, which agrees with our measured value. 
 
-Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab.
 
 # Conclusion
-Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
 
-To summarize, our goal was to confirm Kirchoff's Voltage Law, Kirchhoff's Current Law, and Thevenin, Norton, and superposition theorems by comparing our measured values with our calculated values. The calculated values were found using the laws and theorems mentioned above.  
+To summarize, our goal was to confirm Kirchoff's Voltage Law, Kirchhoff's Current Law, and Thevenin, Norton, and superposition theorems by comparing our measured values with our calculated values. The calculated values were found using the laws and theorems mentioned above, as well as the resistor values we measured. With the exception of our V<sub>4</sub>, all of our measured and calculated voltages agreed with each other.   
