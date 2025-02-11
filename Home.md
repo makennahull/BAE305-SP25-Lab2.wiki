@@ -140,6 +140,16 @@ Part 2 - Parallel Circuit
 
 
 # Test Results
+The results obtained for step 1.1 of this lab are shown in the table below. 
+**Table 1: Resistance Values**
+|Expected Resistance (Ω)| Actual Resistance (Ω)|
+|----------|----------|
+|2200|2176|
+|4700|4655|
+|220000|218100|
+|6800|6670|
+|15000|14880|
+
 The results obtained for step 1.2 of this lab are shown in the table below. 
 **Table 1: Voltage Drop in Series Circuit**
 |Voltage Label|Voltage Drop (Volts)|
@@ -181,14 +191,13 @@ The results obtained for step 2.3 of this lab are shown in the table below.
 |----------|----------|----------|
 |V<sub>TH</sub>|9.69 V|9.53 V|
 |I<sub>N</sub>|2.59 mA|2.52 mA|
-R<sub>TH</sub>/R<sub>N</sub>|3.76 kohms|3.79 kohms|
+R<sub>TH</sub>/R<sub>N</sub>|3.76 kΩ|3.79 kΩ|
 
 # Discussion
-Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
 
 Kirchhoff's Law states that the sum of all currents flowing into a load equals the sum of currents flowing out of the load. When analyzing our circuit, you can use the node at the top of the circuit to look at the relationship between all of the currents. In doing so, you have 1.82 mA= (0.17+0.02+1.62)mA. This gives you 1.82 mA= 1.81 mA. This 0.1 mA difference is acceptable and is likely due to rounding differences. So, yes, the measured currents are in agreement with Kirchhoff's Current Law. 
 
-Kirchhoff's Voltage Law says that the sum of all voltages in a circuit are equal to zero. 
+Kirchhoff's Voltage Law says that the sum of all voltages in a circuit are equal to zero. When finding our calculated voltages, we used the resistance values we measured at the beginning of the lab, which can be found in Table 1.  
 
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
 
