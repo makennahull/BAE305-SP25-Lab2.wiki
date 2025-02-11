@@ -24,8 +24,6 @@ The goal of this lab is to practice dealing with basic circuits. We utilized Ohm
 * We recorded the measured resistance.
 
 2. We built the below circuit on the solder protoboard.
-https://github.com/makennahull/BAE305-SP25-Lab2/blob/main/Circuit Drawing 1.png
-
 <p align="center">
 <img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab2/blob/main/Circuit Drawing 1.png">
 </p>
