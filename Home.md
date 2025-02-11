@@ -110,16 +110,31 @@ Or perhaps a nicer smaller, centered image like this (using html):
 2. DC Power Supply (DCPS)
 
 # Test Procedures
-This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results.
-* To measure the equivalent resistance we placed the DMM in terminal X of R1 and terminal X on R3.
-* To measure the capacitance of the capacitor we used the DMM in mode X.
 
-6. 
+**Using the DMM**
+* As a Voltmeter
+We set the dial to Volts and plugged the red lead into the voltage spot. We placed the DMM in parallel with the element being measured. This was done by placing one DMM lead on either side of the element.
+
+* As a Ammeter
+We set the dial to Amperes and plugged the red lead into the current spot. We placed the DMM in series with the element being measured. This was done by disconnecting one end of the element and placing the DMM lead to it and connecting the other DMM lead to the adjacent element.
+
+* As an Ohm meter
+We set the dial to Ohms and plugged the red lead into the voltage spot. We measured resistance by placing the DMM leads on either side of the resistor.
+
+
+**Step specifics (numbering corresponds to assembly procedures)**
+Part 1 - Series Circuit
+7. 
 * We disconnected the side of R1 next to R2.
 * We held one lead to the disconnected side of R1 and one lead to R2 on the side of R1 and recorded the current. 
 
+Part 2 - Parallel Circuit
+2.1 - KCL
+1. 
+* Resistors in series were placed with one end of each in the same row in adjacent columns.
+* Resistors in parallel were placed in adjacent columns with both ends in the same rows.
 
- 
+
 # Test Results
 The results obtained for step 2.1.5 of this lab are shown in the table below.
 
