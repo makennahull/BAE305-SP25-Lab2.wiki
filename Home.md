@@ -181,9 +181,9 @@ The results obtained for step 2.2.3 of this lab are shown in the table below.
 |Voltage|Measured Voltage (V)|Calculated Voltage(V)|
 |-----------|----------|----------|
 |V<sub>1</sub>|8.45|8.47|
-|V<sub>2/3</sub>|3.55|1.13|
-|V<sub>4</sub>|3.55|2.53|
-|V<sub>5</sub>|3.55|4.36|
+|V<sub>2/3</sub>|3.55|3.66|
+|V<sub>4</sub>|3.55|4.36|
+|V<sub>5</sub>|3.55|3.53|
 
 The results obtained for step 2.3 of this lab are shown in the table below. 
 
